@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threat Intelligence Aggregator Toolkit</title>
+    <meta
+      name="description"
+      content="Blue Team automation toolkit for IOC extraction, validation, correlation, reporting, and blocklist generation."
+    />
+    <style>
+      :root {
+        --bg: #f7f8fb;
+        --panel: #ffffff;
+        --ink: #172033;
+        --muted: #5d687c;
+        --line: #d9deea;
+        --accent: #0f766e;
+        --accent-dark: #115e59;
+        --risk: #b91c1c;
+        --warn: #a16207;
+        --code: #111827;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.55;
+      }
+
+      a {
+        color: var(--accent-dark);
+        font-weight: 700;
+      }
+
+      .hero {
+        background: #172033;
+        color: #ffffff;
+        padding: 48px 20px 34px;
+      }
+
+      .wrap {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        color: #99f6e4;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 10px 0 14px;
+        font-size: clamp(34px, 6vw, 64px);
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin: 0 0 16px;
+        font-size: 28px;
+        letter-spacing: 0;
+      }
+
+      h3 {
+        margin: 0 0 8px;
+        font-size: 18px;
+      }
+
+      .hero p {
+        max-width: 820px;
+        margin: 0;
+        color: #d8dee9;
+        font-size: 18px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 10px 16px;
+        border: 1px solid #99f6e4;
+        border-radius: 6px;
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+      }
+
+      main {
+        padding: 28px 0 48px;
+      }
+
+      section {
+        padding: 28px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+      }
+
+      .metric {
+        font-size: 34px;
+        font-weight: 800;
+      }
+
+      .metric.risk {
+        color: var(--risk);
+      }
+
+      .metric.warn {
+        color: var(--warn);
+      }
+
+      .metric.good {
+        color: var(--accent-dark);
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .flow {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .step {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 14px;
+        min-height: 92px;
+      }
+
+      ul {
+        padding-left: 20px;
+        margin: 8px 0 0;
+      }
+
+      code,
+      pre {
+        background: var(--code);
+        color: #f9fafb;
+        border-radius: 8px;
+      }
+
+      code {
+        padding: 2px 5px;
+      }
+
+      pre {
+        overflow: auto;
+        padding: 16px;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+
+      .image-frame {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+      }
+
+      .image-frame img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+      }
+
+      footer {
+        padding: 28px 0;
+        color: var(--muted);
+      }
+
+      @media (max-width: 900px) {
+        .grid,
+        .flow,
+        .two-col {
+          grid-template-columns: 1fr;
+        }
+
+        h1 {
+          font-size: 38px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Cybersecurity Blue Team Project</div>
+        <h1>Threat Intelligence Aggregator Toolkit</h1>
+        <p>
+          A modular Python toolkit that extracts IOCs from mock OSINT feeds, validates public
+          infrastructure, correlates repeated indicators across sources, and exports deployment-ready
+          blocklists plus final reporting artifacts.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/mr1381122/threat-intelligence-aggregator">View GitHub Repository</a>
+          <a class="button" href="../deliverables/TI_Aggregator_Project_Documentation.pdf">Open Project Report</a>
+          <a class="button" href="../deliverables/TI_Aggregator_Final_Presentation.pptx">Download Presentation</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="wrap">
+          <h2>Executive Results</h2>
+          <div class="grid">
+            <div class="card">
+              <div class="metric good">24</div>
+              <div class="muted">Unique indicators discovered</div>
+            </div>
+            <div class="card">
+              <div class="metric warn">12</div>
+              <div class="muted">Repeated indicators correlated</div>
+            </div>
+            <div class="card">
+              <div class="metric risk">8</div>
+              <div class="muted">High severity indicators</div>
+            </div>
+            <div class="card">
+              <div class="metric good">12</div>
+              <div class="muted">Deployment blocklist entries</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <h2>How The Toolkit Works</h2>
+          <div class="flow">
+            <div class="step"><h3>Load Feeds</h3><p class="muted">Mock OSINT threat feeds are loaded from Python data modules.</p></div>
+            <div class="step"><h3>Parse IOCs</h3><p class="muted">Regex extracts IPs, domains, URLs, hashes, and emails.</p></div>
+            <div class="step"><h3>Validate</h3><p class="muted">The native ipaddress module rejects internal or loopback IPs.</p></div>
+            <div class="step"><h3>Normalize</h3><p class="muted">Indicators are converted into a consistent schema.</p></div>
+            <div class="step"><h3>Correlate</h3><p class="muted">Repeated indicators are scored by distinct feed count.</p></div>
+            <div class="step"><h3>Export</h3><p class="muted">Reports, JSON, and blocklists are written to outputs.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap two-col">
+          <div class="card">
+            <h2>Highlighted Intelligence</h2>
+            <h3>High-risk IP appearing in 5+ feeds</h3>
+            <ul>
+              <li><strong>8.8.8.8</strong> appeared in 5 mock threat feeds.</li>
+            </ul>
+            <h3>Consolidated malicious domains</h3>
+            <ul>
+              <li>bad-example.com</li>
+              <li>invoice-alert.org</li>
+              <li>loader-cdn.net</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Repeated Hash Findings</h2>
+            <ul>
+              <li>44d88612fea8a8f36de82e1278abb02f - High</li>
+              <li>275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f - High</li>
+              <li>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 - Medium</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <h2>Run Locally</h2>
+          <pre><code>cd "pro1"
+py ti_aggregator.py</code></pre>
+          <p class="muted">
+            The project uses fixed mock OSINT feeds for deterministic demonstration. Changing
+            <code>ti_modules/feeds.py</code> changes the generated intelligence output.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <h2>Module Evidence</h2>
+          <div class="two-col">
+            <div class="image-frame">
+              <img src="assets/toolkit-run.png" alt="Terminal screenshot showing the TI Aggregator running successfully" />
+            </div>
+            <div class="image-frame">
+              <img src="assets/generated-outputs.png" alt="Screenshot showing generated output files" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Threat Intelligence Aggregator Toolkit - Python standard-library IOC automation project.
+      </div>
+    </footer>
+  </body>
+</html>
