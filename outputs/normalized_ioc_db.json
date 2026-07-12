@@ -1,0 +1,248 @@
+[
+  {
+    "value": "bad-example.com",
+    "type": "domain",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "MalwareBazaar Daily Feed",
+      "PhishTank Community Feed",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 5,
+    "severity": "High"
+  },
+  {
+    "value": "customer-verify.co",
+    "type": "domain",
+    "sources": [
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "invoice-alert.org",
+    "type": "domain",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "OpenPhish Premium Sample",
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 4,
+    "severity": "High"
+  },
+  {
+    "value": "loader-cdn.net",
+    "type": "domain",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "OpenPhish Premium Sample",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 4,
+    "severity": "High"
+  },
+  {
+    "value": "one-off-malware.site",
+    "type": "domain",
+    "sources": [
+      "OpenPhish Premium Sample"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "payload-mirror.net",
+    "type": "domain",
+    "sources": [
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "stage-gateway.biz",
+    "type": "domain",
+    "sources": [
+      "MalwareBazaar Daily Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "update-checker.io",
+    "type": "domain",
+    "sources": [
+      "MalwareBazaar Daily Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "abuse@one-off-malware.site",
+    "type": "email",
+    "sources": [
+      "OpenPhish Premium Sample"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "alert@invoice-alert.org",
+    "type": "email",
+    "sources": [
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "phish.ops@bad-example.com",
+    "type": "email",
+    "sources": [
+      "AbuseIPDB OSINT Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "support@customer-verify.co",
+    "type": "email",
+    "sources": [
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "1.1.1.1",
+    "type": "ip",
+    "sources": [
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "185.199.108.153",
+    "type": "ip",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "OpenPhish Premium Sample"
+    ],
+    "total_feed_count": 2,
+    "severity": "Medium"
+  },
+  {
+    "value": "45.155.205.233",
+    "type": "ip",
+    "sources": [
+      "AlienVault OTX Pulse",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 2,
+    "severity": "Medium"
+  },
+  {
+    "value": "8.8.8.8",
+    "type": "ip",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "MalwareBazaar Daily Feed",
+      "PhishTank Community Feed",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 5,
+    "severity": "High"
+  },
+  {
+    "value": "9.9.9.9",
+    "type": "ip",
+    "sources": [
+      "OpenPhish Premium Sample"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  },
+  {
+    "value": "44d88612fea8a8f36de82e1278abb02f",
+    "type": "md5",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "MalwareBazaar Daily Feed",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 4,
+    "severity": "High"
+  },
+  {
+    "value": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "type": "sha256",
+    "sources": [
+      "MalwareBazaar Daily Feed",
+      "OpenPhish Premium Sample",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 3,
+    "severity": "High"
+  },
+  {
+    "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "sha256",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 2,
+    "severity": "Medium"
+  },
+  {
+    "value": "http://loader-cdn.net/dropper.bin",
+    "type": "url",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "OpenPhish Premium Sample",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 4,
+    "severity": "High"
+  },
+  {
+    "value": "https://bad-example.com/login/update.exe",
+    "type": "url",
+    "sources": [
+      "AbuseIPDB OSINT Feed",
+      "AlienVault OTX Pulse",
+      "MalwareBazaar Daily Feed",
+      "PhishTank Community Feed",
+      "URLHaus Malware URL Feed"
+    ],
+    "total_feed_count": 5,
+    "severity": "High"
+  },
+  {
+    "value": "https://invoice-alert.org/secure/session",
+    "type": "url",
+    "sources": [
+      "OpenPhish Premium Sample",
+      "PhishTank Community Feed"
+    ],
+    "total_feed_count": 2,
+    "severity": "Medium"
+  },
+  {
+    "value": "https://stage-gateway.biz/a/loader",
+    "type": "url",
+    "sources": [
+      "MalwareBazaar Daily Feed"
+    ],
+    "total_feed_count": 1,
+    "severity": "Low"
+  }
+]

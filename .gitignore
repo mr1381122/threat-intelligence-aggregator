@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.agents/
+.codex/
+
+~$*
+*.tmp
+
+.DS_Store
+Thumbs.db

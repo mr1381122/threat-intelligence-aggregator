@@ -1,0 +1,26 @@
+Threat Intelligence Aggregator - Final TI Report
+==========================================================
+Unique indicators discovered: 24
+Repeated indicators: 12
+High severity: 8
+Medium severity: 4
+Low severity tracked only: 12
+
+High-risk IPs appearing in 5+ feeds:
+- 8.8.8.8 (5 feeds): AbuseIPDB OSINT Feed, AlienVault OTX Pulse, MalwareBazaar Daily Feed, PhishTank Community Feed, URLHaus Malware URL Feed
+
+Consolidated malicious domain list:
+- bad-example.com
+- invoice-alert.org
+- loader-cdn.net
+
+Hashes flagged across multiple TI sources:
+- 44d88612fea8a8f36de82e1278abb02f (4 feeds, High)
+- 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f (3 feeds, High)
+- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (2 feeds, Medium)
+
+Deployment blocklist counts:
+- Firewall IPs: 3
+- DNS/Web domains: 3
+- EDR/AV hashes: 3
+- Proxy URLs: 3
